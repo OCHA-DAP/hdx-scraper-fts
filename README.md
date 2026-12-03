@@ -54,7 +54,7 @@ uploaded; and finally a HAPI funding dataset is produced from the global data.
 3. **COVID-19 tracking**: funding flows tagged with COVID-19 are extracted and
    reported separately.
 4. **GHO flag**: `isPartOfGHO` (Y/N) is the plan's GHO membership in that year,
-   from the plan overview. "Not specified" rows (funding outside any plan) are N.
+   from the plan overview. "Not specified" rows (funding for which the reporter did not specify a plan) are N.
 5. **Non-country rows** (global requirements/funding file only): funding to
    Global, regional and unspecified locations, funding shared across several
    locations, and plan requirements and funding not attributed to a single
